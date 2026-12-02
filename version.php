@@ -25,9 +25,9 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2024100800;        // The current module version (Date: YYYYMMDDXX).
-$plugin->requires  = 2023100900;        // Requires this Moodle version.
+$plugin->version   = 2026120200;        // The current module version (Date: YYYYMMDDXX).
+$plugin->requires  = 2026100500;        // Requires this Moodle version.
 $plugin->component = 'mod_leganto';     // Full name of the plugin (used for diagnostics).
 $plugin->cron      = 0;
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = 'v4.5.1 (Build: 20241008)';
+$plugin->release   = 'v5.3.0 (Build: 20261202)';

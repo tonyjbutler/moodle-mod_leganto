@@ -33,6 +33,11 @@ visibility).
 Changelog
 ---------
 
+2026-12-02  v5.3.0
+
+  * Improve appearance of reading lists in dark mode
+  * Address new issues identified by code checker and CI tests
+
 2024-10-08  v4.5.1
 
   * Add option to use new Leganto UI for citation links
@@ -85,14 +90,14 @@ Installing from the Git repository (recommended if you installed Moodle from
 Git):
 
 Follow the instructions at
-https://docs.moodle.org/405/en/Git_for_Administrators#Installing_a_contributed_extension_from_its_Git_repository,
-e.g. for the Moodle 4.5.x code:
+https://docs.moodle.org/503/en/Git_for_Administrators#Installing_a_contributed_extension_from_its_Git_repository,
+e.g. for the Moodle 5.3.x code:
 
     $ cd /path/to/your/moodle/
     $ cd mod/
     $ git clone https://github.com/tonyjbutler/moodle-mod_leganto.git leganto
     $ cd leganto/
-    $ git checkout -b MOODLE_405_STABLE origin/MOODLE_405_STABLE
+    $ git checkout -b MOODLE_503_STABLE origin/MOODLE_503_STABLE
     $ git branch -d master
     $ cd /path/to/your/moodle/
     $ echo /mod/leganto/ >> .git/info/exclude
@@ -113,7 +118,7 @@ Updating Moodle
 ---------------
 If you installed Moodle and the Leganto reading list module from Git you can
 run the following commands to update both (see
-https://docs.moodle.org/405/en/Git_for_Administrators#Installing_a_contributed_extension_from_its_Git_repository):
+https://docs.moodle.org/503/en/Git_for_Administrators#Installing_a_contributed_extension_from_its_Git_repository):
 
     $ cd /path/to/your/moodle/
     $ git pull
